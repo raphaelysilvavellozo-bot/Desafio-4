@@ -1,0 +1,52 @@
+/* =========================================================
+   Prefeitura - Gestão de IPTU
+   Altere as variáveis abaixo para personalizar o sistema
+   (cores, fontes, espaçamentos e bordas).
+   ========================================================= */
+:root {
+  --cor-primaria: #ad0e23;
+  --cor-primaria-escura: #dd2727;
+  --cor-sobre-primaria: #ffffff;
+  --cor-destaque: #f5b400;
+  --cor-fundo: #f3f5fa;
+  --cor-menu: #e3e9f7;
+  --cor-menu-hover: #d3ddf3;
+  --cor-texto: #1f2933;
+  --cor-texto-suave: #5f6b7a;
+  --cor-borda: #dfe3ea;
+  --cor-tabela-cabecalho: #e8edf8;
+  --cor-erro: #d93636;
+
+  --fonte-titulo: 'Source Sans 3', sans-serif;
+  --fonte-texto: 'Source Sans 3', sans-serif;
+
+  --raio: 6px;
+  --raio-grande: 12px;
+  --espaco: 28px;
+}
+
+.layout {
+  display: flex;
+  min-height: calc(100vh - 82px);
+}
+
+.conteudo {
+  flex: 1;
+  padding: var(--espaco);
+  min-width: 0;
+}
+
+.carregando-app {
+  padding: 40px;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .layout {
+    flex-direction: column;
+  }
+
+  .conteudo {
+    padding: 18px;
+  }
+}

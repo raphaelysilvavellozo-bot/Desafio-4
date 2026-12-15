@@ -1,0 +1,51 @@
+.campo-texto {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+}
+
+.campo-texto label {
+  margin-bottom: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--cor-texto);
+}
+
+.campo-obrigatorio {
+  color: var(--cor-erro);
+}
+
+.campo-texto input,
+.campo-texto select,
+.campo-texto textarea {
+  padding: 10px 12px;
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio);
+  font-size: 15px;
+  width: 100%;
+  background-color: #fff;
+  color: var(--cor-texto);
+}
+
+.campo-texto textarea {
+  resize: vertical;
+}
+
+.campo-texto input:focus,
+.campo-texto select:focus,
+.campo-texto textarea:focus {
+  outline: 2px solid var(--cor-destaque);
+  border-color: var(--cor-primaria);
+}
+
+.campo-com-erro input,
+.campo-com-erro select,
+.campo-com-erro textarea {
+  border-color: var(--cor-erro);
+}
+
+.campo-erro {
+  margin-top: 5px;
+  font-size: 13px;
+  color: var(--cor-erro);
+}

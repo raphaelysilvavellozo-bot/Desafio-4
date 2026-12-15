@@ -1,0 +1,31 @@
+.cabecalho {
+  background-color: var(--cor-primaria);
+  color: var(--cor-sobre-primaria);
+  padding: 16px 28px;
+  border-bottom: 4px solid var(--cor-destaque);
+}
+
+.cabecalho-marca {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.cabecalho-icone {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background-color: var(--cor-sobre-primaria);
+}
+
+.cabecalho h1 {
+  margin: 0;
+  font-size: 24px;
+  letter-spacing: 0.3px;
+}
+
+.cabecalho p {
+  margin: 2px 0 0;
+  font-size: 14px;
+  opacity: 0.85;
+}

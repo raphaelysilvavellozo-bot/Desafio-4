@@ -1,0 +1,32 @@
+.dashboard h1 {
+  margin: 0;
+  font-size: 28px;
+  color: var(--cor-primaria);
+}
+
+.dashboard-boas-vindas {
+  color: var(--cor-texto-suave);
+  margin: 6px 0 0;
+}
+
+.indicadores {
+  display: flex;
+  gap: 18px;
+  margin-top: 24px;
+  flex-wrap: wrap;
+}
+
+.atalhos {
+  margin-top: 32px;
+}
+
+.atalhos h2 {
+  font-size: 18px;
+  margin: 0 0 12px;
+}
+
+.atalhos-botoes {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}

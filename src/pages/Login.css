@@ -1,0 +1,51 @@
+.pagina-login {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: linear-gradient(135deg, var(--cor-primaria), var(--cor-primaria-escura));
+}
+
+.formulario-login {
+  background-color: #fff;
+  width: 100%;
+  max-width: 400px;
+  padding: 32px;
+  border-radius: var(--raio-grande);
+  box-shadow: 0 10px 30px #00000030;
+}
+
+.login-icone {
+  display: block;
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 12px;
+}
+
+.formulario-login h1 {
+  color: var(--cor-primaria);
+  font-size: 24px;
+  text-align: center;
+  margin: 0;
+}
+
+.formulario-login h2 {
+  color: var(--cor-texto-suave);
+  font-size: 16px;
+  font-weight: 400;
+  text-align: center;
+  margin: 6px 0 24px;
+}
+
+.formulario-login .botao {
+  width: 100%;
+  margin-top: 6px;
+}
+
+.login-dica {
+  margin: 16px 0 0;
+  text-align: center;
+  font-size: 13px;
+  color: var(--cor-texto-suave);
+}

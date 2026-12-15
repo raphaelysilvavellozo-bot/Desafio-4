@@ -1,0 +1,30 @@
+.cartao-indicador {
+  background-color: #fff;
+  border: 1px solid var(--cor-borda);
+  border-top: 4px solid var(--cor-destaque);
+  border-radius: var(--raio-grande);
+  padding: 20px;
+  min-width: 190px;
+  flex: 1;
+  box-shadow: 0 2px 6px #00000010;
+}
+
+.cartao-indicador h3 {
+  color: var(--cor-texto-suave);
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.cartao-valor {
+  color: var(--cor-primaria);
+  font-size: 32px;
+  font-weight: 700;
+  margin: 8px 0 0;
+}
+
+.cartao-descricao {
+  color: var(--cor-texto-suave);
+  font-size: 13px;
+  margin: 6px 0 0;
+}
